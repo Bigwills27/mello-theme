@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff">
+  <meta name="description" content="Adalene — color-forward leather bags and small leather goods.">
+  <title>Adalene — cue the color</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/storefront.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/home.js"></script>
+  <link rel="stylesheet" href="css/adalene.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="adalene-home">
+    <section class="ada-hero" aria-labelledby="hero-title">
+      <img src="images/hero.webp" alt="A woman holding a warm brown leather handbag against a soft neutral background" fetchpriority="high" width="1800" height="900">
+      <div class="ada-hero-copy">
+        <p class="eyebrow">A little color goes a long way</p>
+        <h1 id="hero-title">CUE THE COLOR</h1>
+        <a class="ada-button" href="shop.html">Shop the collection <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <section class="ada-products section container" aria-labelledby="best-sellers-title">
+      <header class="ada-section-heading"><p class="eyebrow">The pieces you come back to</p><h2 id="best-sellers-title">BEST SELLERS</h2><span class="ada-rule" aria-hidden="true"></span></header>
+      <div class="ada-product-carousel">
+        <button class="ada-carousel-btn ada-carousel-prev" type="button" aria-label="Previous products"><span aria-hidden="true"></span></button>
+        <div id="home-best" class="product-grid ada-product-track"></div>
+        <button class="ada-carousel-btn ada-carousel-next" type="button" aria-label="Next products"><span aria-hidden="true"></span></button>
+      </div>
+      <a class="ada-text-link" href="best-sales.html">Shop all bags <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></a>
+    </section>
+
+    <section class="ada-category-band" aria-label="Shop by collection">
+      <a class="ada-category ada-category--mini" href="category.html?category=Mini%20Leather%20Goods">
+        <img src="images/category-mini.webp" alt="Bright leather mini wallet on a turquoise background" loading="lazy">
+        <span>MINI LEATHER GOODS</span>
+      </a>
+      <a class="ada-category ada-category--belts" href="category.html?category=Leather%20Belts">
+        <img src="images/category-belts.webp" alt="Leather belt styled with a crisp white blouse and blue trousers" loading="lazy">
+        <span>LEATHER BELTS</span>
+      </a>
+    </section>
+
+    <section class="ada-story container" aria-label="About Adalene">
+      <article class="ada-story-card ada-story-card--brand">
+        <img src="images/product-03.webp" alt="Adalene leather bag from the latest collection" loading="lazy">
+        <div><p class="eyebrow">A family owned label</p><h2>BRAND</h2><a class="ada-text-link" href="pages/about.html">Read our story <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></a></div>
+      </article>
+      <article class="ada-story-card ada-story-card--craft">
+        <img src="images/product-06.webp" alt="Close view of a handcrafted leather accessory" loading="lazy">
+        <div><p class="eyebrow">Considered in every detail</p><h2>PRODUCTS</h2><a class="ada-text-link" href="pages/custom.html">About our leather <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></a></div>
+      </article>
+      <article class="ada-story-card ada-story-card--origin">
+        <img src="images/product-01.webp" alt="Adalene bag made in the United States" loading="lazy">
+        <div><p class="eyebrow">Made with care</p><h2>CREATED IN THE USA</h2><a class="ada-text-link" href="pages/custom.html">Learn our process <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></a></div>
+      </article>
+    </section>
+
+    <section class="ada-social section container" aria-labelledby="ada-social-title">
+      <header class="ada-section-heading"><p class="eyebrow">Everyday color, out in the world</p><h2 id="ada-social-title">FOLLOW<br>ADALENE ON INSTAGRAM</h2><a href="https://www.instagram.com/" class="ada-text-link" target="_blank" rel="noopener">@adaleneshop <span class="ui-arrow ui-arrow--up-right" aria-hidden="true"></span></a></header>
+      <div class="ada-social-grid"><img src="images/product-01.webp" alt="Adalene crossbody bag in warm leather" loading="lazy"><img src="images/product-02.webp" alt="Adalene structured handbag" loading="lazy"><img src="images/product-03.webp" alt="Adalene shoulder bag" loading="lazy"><img src="images/product-04.webp" alt="Adalene top handle bag" loading="lazy"><img src="images/product-05.webp" alt="Adalene leather goods" loading="lazy"><img src="images/product-07.webp" alt="Adalene colorful mini leather good" loading="lazy"></div>
+    </section>
+
+    <section class="ada-benefits" aria-label="Store benefits"><p>Worldwide shipping</p><p>Easy 30 day returns</p><p>12 month warranty</p></section>
+
+    <section class="ada-newsletter section container" aria-labelledby="newsletter-title">
+      <div><p class="eyebrow">A good thing in your inbox</p><h2 id="newsletter-title">JOIN US!</h2></div>
+      <form data-newsletter><label for="newsletter-email">Email *</label><div class="inline-form"><input id="newsletter-email" type="email" required autocomplete="email" placeholder="Your email address"><button class="ada-button" type="submit">Send <span class="ui-arrow ui-arrow--right" aria-hidden="true"></span></button></div><label class="consent"><input type="checkbox" required>Yes, subscribe me to your newsletter.</label><p role="status" class="form-status"></p></form>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
